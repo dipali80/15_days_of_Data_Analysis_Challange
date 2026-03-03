@@ -1,0 +1,54 @@
+
+
+Project Summary
+
+This repository contains my 15-Day Data Analysis Challenge, where I explored sales and inventory datasets using Python (Pandas, NumPy, Matplotlib, Seaborn). Each day I approached the data with a new problem, new perspective, and new methods to uncover actionable insights.
+
+The project demonstrates how structured exploration can transform raw data into meaningful business stories — from seasonality and supplier performance to transfer activity and channel dynamics.
+
+Key Questions We Answered
+
+What are the seasonal peaks in sales?
+
+July and September emerged as the highest demand months.
+
+March and November showed relatively lower demand.
+
+Which categories dominate retail vs warehouse sales?
+
+Liquor drives retail demand.
+
+Beer dominates warehouse demand.
+
+Wine balances both channels.
+
+What is the share of retail vs warehouse sales overall?
+
+Warehouse sales ≈ 78% of total.
+
+Retail sales ≈ 22% of total.
+
+Which products have the highest transfer activity?
+
+Liquor, Wine, and Beer → high transfers (fast-moving categories).
+
+Which products have the lowest transfer activity?
+
+Non-Alcohol, Store Supplies, Dunnage → minimal transfers (niche categories).
+
+Which suppliers are retail-focused vs wholesale-focused?
+
+Retail-focused: Smaller suppliers with high retail-to-warehouse ratios.
+
+Wholesale-focused: Large suppliers like Anheuser Busch, Miller Brewing, Crown Imports.
+
+ Insights We Found
+Seasonality matters → Inventory planning should prioritize July and September peaks.
+
+Channel dynamics → Wholesale dominates overall, but Liquor is the key retail driver.
+
+Transfer inefficiencies → High transfers in Liquor/Wine/Beer suggest strong demand but also highlight the need for better forecasting.
+
+Supplier segmentation → Clear distinction between retail-heavy and wholesale-heavy suppliers helps in negotiation and strategy.
+
+Niche categories → Non-Alcohol and Supplies contribute little, signaling specialized demand.
